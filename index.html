@@ -123,8 +123,22 @@
       transition: color 0.2s ease;
     }
 
-    .nav-links a:hover {
+    .nav-links a:hover,
+    .nav-links a.active {
       color: var(--gold-soft);
+    }
+
+    .nav-badge-new {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 6px;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #0a0a0c;
+      background: var(--gold);
+      border-radius: 4px;
+      vertical-align: middle;
     }
 
     /* Hamburger Button for Mobile */
@@ -273,6 +287,35 @@
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #0a0a0c;
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-soft);
+      transform: translateY(-2px);
     }
 
     .collab-badge {
@@ -574,6 +617,34 @@
       min-height: 22px;
     }
 
+    /* Banner Promosi Peluncuran Terbaru di Beranda */
+    .launch-banner {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.12), rgba(18, 18, 21, 0.95));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .launch-banner-text {
+      max-width: 600px;
+    }
+
+    .launch-banner-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      margin-bottom: 10px;
+    }
+
+    .launch-banner-desc {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
     /* Footer */
     footer {
       padding: 80px 0 48px;
@@ -718,7 +789,7 @@
         transition: max-height 0.3s ease;
       }
       .nav-links.open {
-        max-height: 300px;
+        max-height: 360px;
       }
       .nav-links li {
         width: 100%;
@@ -734,6 +805,11 @@
       }
       .poll-options {
         grid-template-columns: 1fr;
+      }
+      .launch-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 20px;
       }
     }
 
@@ -796,6 +872,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#beranda">Beranda</a></li>
         <li><a href="#karya">Karya</a></li>
+         <li><a href="terbaru.html">Terbaru <span class="nav-badge-new">NEW</span></a></li>
         <li><a href="#bts">Di Balik Layar</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
@@ -844,6 +921,22 @@
         <span>BSS Production ×</span>
         <img src="images/logo-bss.png" alt="Osha Pictures" onerror="this.style.display='none'" />
         <span>Osha Pictures</span>
+      </div>
+    </div>
+  </section>
+
+    <!-- TEASER PELUNCURAN TERBARU -->
+  <section class="section" style="padding: 56px 0;">
+    <div class="container">
+      <div class="launch-banner">
+        <div class="launch-banner-text">
+          <div class="section-kicker">Segera Hadir • Peluncuran Terbaru</div>
+          <h2 class="launch-banner-title">Karya Baru Segera Tayang</h2>
+          <p class="launch-banner-desc">
+            Pantau jadwal peluncuran, cuplikan teaser, dan informasi pemutaran perdana karya terbaru dari BSS Production × Osha Pictures.
+          </p>
+        </div>
+        <a href="terbaru.html" class="btn-primary">Buka Halaman Terbaru</a>
       </div>
     </div>
   </section>
