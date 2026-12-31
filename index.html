@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BSS Production × Osha Pictures — Showcase 2025–2026</title>
+  <meta name="description" content="Portofolio karya film pendek BSS Production × Osha Pictures: Payung Hitam, 06.00, dan Surat dari Langit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-dark: #0a0a0c;
+      --bg-card: #121215;
+      --bg-elevated: #18181d;
+      --gold: #d4af37;
+      --gold-soft: #e5c97a;
+      --cream: #f4efe6;
+      --text-main: #f5f5f5;
+      --text-muted: #a6a6ad;
+      --border: rgba(212, 175, 55, 0.22);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 72px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 40%, rgba(212, 175, 55, 0.05), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(212, 175, 55, 0.07), transparent 45%);
+    }
+
+    /* Grain overlay halus untuk kesan film */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.035;
+      z-index: 999;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(10, 10, 12, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .nav-brand span {
+      color: var(--gold-soft);
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-soft);
+    }
+
+    /* Hamburger Button for Mobile */
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      z-index: 110;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--text-main);
+      transition: all 0.3s ease;
+      border-radius: 2px;
+    }
+
+    .nav-toggle.active span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle.active span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 120px 0 80px;
+      text-align: center;
+      position: relative;
+    }
+
+    .eyebrow {
+      font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 24px;
+    }
+
+    .hero-logo-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .hero-logo {
+      max-height: 92px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .hero-logo-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1;
+    }
+
+    .hero-logo-fallback .bss-big {
+      font-size: clamp(3.2rem, 9vw, 6rem);
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #fff;
+    }
+
+    .hero-logo-fallback .bss-sub {
+      font-size: clamp(0.7rem, 2vw, 0.85rem);
+      letter-spacing: 0.45em;
+      color: var(--cream);
+      margin-top: 8px;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.75rem, 4.5vw, 3.2rem);
+      letter-spacing: 0.12em;
+      margin-top: 12px;
+      margin-bottom: 10px;
+    }
+
+    .hero-tagline {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      color: var(--cream);
+      opacity: 0.9;
+      margin-bottom: 44px;
+      padding: 0 12px;
+    }
+
+    .hero-posters {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      max-width: 820px;
+      margin: 0 auto 44px;
+    }
+
+    .hero-poster-card {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      aspect-ratio: 3 / 4;
+      cursor: pointer;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .hero-poster-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      border-color: var(--gold);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 25px rgba(212, 175, 55, 0.18);
+    }
+
+    .hero-poster-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-poster-label {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 14px 12px;
+      background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .collab-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: clamp(0.72rem, 1.8vw, 0.82rem);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255,255,255,0.02);
+      max-width: 100%;
+    }
+
+    .collab-badge img {
+      height: 22px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    /* Section Header */
+    .section {
+      padding: 88px 0;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.55rem, 3.6vw, 2.5rem);
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+
+    .section-desc {
+      max-width: 640px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Film Showcase Card */
+    .film-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 36px;
+      margin-bottom: 48px;
+      transition: border-color 0.3s ease;
+    }
+
+    .film-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .film-card:hover {
+      border-color: var(--border);
+    }
+
+    .film-meta-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.76rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      padding-bottom: 18px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .film-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 310px) 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .film-poster {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 3 / 4;
+      background: var(--bg-elevated);
+      cursor: zoom-in;
+      width: 100%;
+    }
+
+    .film-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .film-poster:hover img {
+      transform: scale(1.03);
+    }
+
+    .film-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.85rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      margin-bottom: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .film-quote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1.05rem, 2vw, 1.15rem);
+      color: var(--gold-soft);
+      margin-bottom: 20px;
+    }
+
+    .film-synopsis {
+      color: #d6d6dc;
+      font-size: 0.96rem;
+      margin-bottom: 24px;
+      max-width: 60ch;
+    }
+
+    .credits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      padding: 18px 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+
+    .credit-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    /* Film Strip Gallery */
+    .film-strip-wrap {
+      margin-top: 28px;
+      background: #070708;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 8px;
+      padding: 14px 12px;
+      position: relative;
+    }
+
+    .film-strip-wrap::before,
+    .film-strip-wrap::after {
+      content: "";
+      display: block;
+      height: 8px;
+      background-image: repeating-linear-gradient(
+        to right,
+        rgba(255,255,255,0.16) 0,
+        rgba(255,255,255,0.16) 14px,
+        transparent 14px,
+        transparent 28px
+      );
+      border-radius: 2px;
+    }
+
+    .film-strip-wrap::before { margin-bottom: 10px; }
+    .film-strip-wrap::after { margin-top: 10px; }
+
+    .film-strip {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .strip-item {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      border-radius: 4px;
+      background: #1a1a1f;
+      cursor: zoom-in;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .strip-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .strip-item:hover img {
+      transform: scale(1.06);
+    }
+
+    /* BTS Polaroid Section */
+    .bts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 36px;
+      align-items: center;
+      margin-top: 24px;
+    }
+
+    .polaroid {
+      background: #ece6d9;
+      color: #18181b;
+      padding: 14px 14px 20px;
+      border-radius: 4px;
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.55);
+      transition: transform 0.35s ease;
+      cursor: zoom-in;
+    }
+
+    .polaroid:nth-child(1) { transform: rotate(-2deg); }
+    .polaroid:nth-child(2) { transform: rotate(2deg); }
+
+    .polaroid:hover {
+      transform: rotate(0deg) scale(1.02);
+    }
+
+    .polaroid img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background: #cfc8b8;
+    }
+
+    .polaroid-caption {
+      margin-top: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      letter-spacing: 0.02em;
+      text-align: center;
+    }
+
+    /* Polling Interaktif */
+    .poll-box {
+      max-width: 720px;
+      margin: 48px auto 0;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .poll-options {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .poll-btn {
+      background: var(--bg-elevated);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .poll-btn:hover,
+    .poll-btn.active {
+      border-color: var(--gold);
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold-soft);
+    }
+
+    .poll-result {
+      margin-top: 16px;
+      font-size: 0.9rem;
+      color: var(--cream);
+      min-height: 22px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 80px 0 48px;
+      text-align: center;
+      border-top: 1px solid var(--border-subtle);
+      background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.08), transparent 60%);
+    }
+
+    .footer-quote {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.2rem, 3vw, 1.9rem);
+      max-width: 680px;
+      margin: 0 auto 24px;
+      color: var(--cream);
+      padding: 0 12px;
+    }
+
+    .footer-sub {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 28px;
+    }
+
+    .social-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--cream);
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: #0a0a0c;
+      font-weight: 600;
+    }
+
+    .copyright {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(5, 5, 7, 0.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 85vh;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: #fff;
+      background: rgba(255,255,255,0.08);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .film-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .film-poster {
+        max-width: 300px;
+        margin: 0 auto;
+      }
+      .bts-grid {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .polaroid:nth-child(1),
+      .polaroid:nth-child(2) {
+        transform: rotate(0deg);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: flex;
+      }
+      .nav-links {
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(10, 10, 12, 0.96);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        border-bottom: 1px solid var(--border-subtle);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+      .nav-links.open {
+        max-height: 300px;
+      }
+      .nav-links li {
+        width: 100%;
+        text-align: center;
+      }
+      .nav-links a {
+        display: block;
+        padding: 16px 24px;
+        border-top: 1px solid rgba(255,255,255,0.05);
+      }
+      .section {
+        padding: 64px 0;
+      }
+      .poll-options {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 18px;
+      }
+      .hero {
+        padding: 104px 0 60px;
+      }
+      .hero-posters {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 32px;
+      }
+      .hero-poster-label {
+        font-size: 0.65rem;
+        padding: 18px 6px 8px;
+        letter-spacing: 0.04em;
+      }
+      .film-card {
+        padding: 20px;
+        border-radius: 12px;
+      }
+      .film-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .social-row {
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 280px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .hero-posters {
+        grid-template-columns: 1fr;
+        max-width: 240px;
+      }
+      .hero-poster-label {
+        font-size: 0.8rem;
+        padding: 24px 12px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="nav-brand">BSS <span>PRODUCTION</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#karya">Karya</a></li>
+        <li><a href="#bts">Di Balik Layar</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="beranda" class="hero">
+    <div class="container">
+      <div class="eyebrow">Showcase • 2025–2026</div>
+
+      <!-- LOGO BSS PRODUCTION -->
+      <div class="hero-logo-wrap">
+        <img
+          src="images/logo-bss.png"
+          alt="Logo BSS Production"
+          class="hero-logo"
+          onerror="this.style.display='none'; document.getElementById('bssFallback').style.display='flex';"
+        />
+        <div id="bssFallback" class="hero-logo-fallback">
+          <span class="bss-big">BSS</span>
+          <span class="bss-sub">PRODUCTION</span>
+        </div>
+      </div>
+
+      <h1>PORTOFOLIO KARYA</h1>
+      <p class="hero-tagline">Dari proses belajar, lahir berbagai cerita.</p>
+
+      <!-- 3 POSTER UTAMA -->
+      <div class="hero-posters">
+        <a href="#payung-hitam" class="hero-poster-card">
+          <img src="images/poster-payung-hitam.jpg" alt="Poster Payung Hitam" />
+          <div class="hero-poster-label">Payung Hitam</div>
+        </a>
+        <a href="#film-0600" class="hero-poster-card">
+          <img src="images/poster-0600.jpg" alt="Poster 06.00" />
+          <div class="hero-poster-label">06.00</div>
+        </a>
+        <a href="#surat-dari-langit" class="hero-poster-card">
+          <img src="images/poster-surat-dari-langit.jpg" alt="Poster Surat dari Langit" />
+          <div class="hero-poster-label">Surat dari Langit</div>
+        </a>
+      </div>
+
+      <div class="collab-badge">
+        <span>BSS Production ×</span>
+        <img src="images/logo-osha.png" alt="Osha Pictures" onerror="this.style.display='none'" />
+        <span>Osha Pictures</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE KARYA -->
+  <section id="karya" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Filmografi Pilihan</div>
+        <h2 class="section-title">Tiga Cerita, Satu Perjalanan</h2>
+        <p class="section-desc">
+          Klik poster atau potongan frame di bawah setiap film untuk melihat tampilan lebih besar.
+        </p>
+      </div>
+
+      <!-- KARYA 01: PAYUNG HITAM -->
+      <article id="payung-hitam" class="film-card">
+        <div class="film-meta-top">
+          <span>Karya 01 • Romance Humanis</span>
+          <span>BSS Production</span>
+        </div>
+        <div class="film-grid">
+          <div class="film-poster" onclick="openLightbox('images/poster-payung-hitam.jpg')">
+            <img src="images/poster-payung-hitam.jpg" alt="Poster Film Payung Hitam" />
+          </div>
+          <div>
+            <h3 class="film-title">Payung Hitam</h3>
+            <p class="film-quote">“Tak semua perasaan harus dipaksakan.”</p>
+            <p class="film-synopsis">
+              Tentang rahasia yang tersembunyi di balik sunyi dan bagaimana satu keputusan mengubah segalanya.
+              Sebuah karya yang menjadi langkah awal eksplorasi cerita BSS Production.
+            </p>
+            <div class="credits-grid">
+              <div>
+                <div class="credit-label">Written &amp; Directed by</div>
+                <div>Malik BSS</div>
+              </div>
+              <div>
+                <div class="credit-label">Cast</div>
+                <div>Rayen Prayoga, Citra Marya Ananda, Shelpia Aura</div>
+              </div>
+            </div>
+            <div class="film-strip-wrap">
+              <div class="film-strip">
+                <div class="strip-item" onclick="openLightbox('images/ph-strip-1.jpg')">
+                  <img src="images/ph-strip-1.jpg" alt="Payung Hitam Still 1" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/ph-strip-2.jpg')">
+                  <img src="images/ph-strip-2.jpg" alt="Payung Hitam Still 2" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/ph-strip-3.jpg')">
+                  <img src="images/ph-strip-3.jpg" alt="Payung Hitam Still 3" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- KARYA 02: 06.00 -->
+      <article id="film-0600" class="film-card">
+        <div class="film-meta-top">
+          <span>Karya 02 • Drama</span>
+          <span>BSS Production</span>
+        </div>
+        <div class="film-grid">
+          <div class="film-poster" onclick="openLightbox('images/poster-0600.jpg')">
+            <img src="images/poster-0600.jpg" alt="Poster Film 06.00" />
+          </div>
+          <div>
+            <h3 class="film-title">06.00</h3>
+            <p class="film-quote">“Ada yang berhenti di pukul 06.00.”</p>
+            <p class="film-synopsis">
+              Ketika waktu terus berjalan, tapi ada hal-hal yang belum selesai dan harus dihadapi pagi itu.
+              Menggali kedalaman emosi dalam keterbatasan waktu.
+            </p>
+            <div class="credits-grid">
+              <div>
+                <div class="credit-label">Directed by</div>
+                <div>Malik BSS</div>
+              </div>
+              <div>
+                <div class="credit-label">Written by</div>
+                <div>Zhidan FS</div>
+              </div>
+              <div>
+                <div class="credit-label">Cast</div>
+                <div>Agus Setiawan, Citra Marya Ananda, Bagos Fajar Saputra, Shelpia Aura</div>
+              </div>
+            </div>
+            <div class="film-strip-wrap">
+              <div class="film-strip">
+                <div class="strip-item" onclick="openLightbox('images/06-strip-1.jpg')">
+                  <img src="images/06-strip-1.jpg" alt="06.00 Still 1" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/06-strip-2.jpg')">
+                  <img src="images/06-strip-2.jpg" alt="06.00 Still 2" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/06-strip-3.jpg')">
+                  <img src="images/06-strip-3.jpg" alt="06.00 Still 3" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/06-strip-4.jpg')">
+                  <img src="images/06-strip-4.jpg" alt="06.00 Still 4" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/06-strip-5.jpg')">
+                  <img src="images/06-strip-5.jpg" alt="06.00 Still 5" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- KARYA 03: SURAT DARI LANGIT -->
+      <article id="surat-dari-langit" class="film-card">
+        <div class="film-meta-top">
+          <span>Karya 03 • Drama Inspiratif</span>
+          <span>BSS Production</span>
+        </div>
+        <div class="film-grid">
+          <div class="film-poster" onclick="openLightbox('images/poster-surat-dari-langit.jpg')">
+            <img src="images/poster-surat-dari-langit.jpg" alt="Poster Film Surat dari Langit" />
+          </div>
+          <div>
+            <h3 class="film-title">Surat dari Langit</h3>
+            <p class="film-quote">“Kadang jawaban datang lewat tangan manusia.”</p>
+            <p class="film-synopsis">
+              Sebuah pesan yang menguji keyakinan, menyatukan rindu, dan meninggalkan jejak di hati.
+              Cerita tentang harapan, hubungan antarmanusia, dan makna ketulusan.
+            </p>
+            <div class="credits-grid">
+              <div>
+                <div class="credit-label">Written by</div>
+                <div>Malik BSS &amp; Zhidan FS</div>
+              </div>
+              <div>
+                <div class="credit-label">Produced by</div>
+                <div>BSS Production</div>
+              </div>
+              <div>
+                <div class="credit-label">Cast</div>
+                <div>Nikma Nirmala, Tazzkiyatunafsiyati, Shelpia Aura, Malik BSS, Puyol Sukmadi, Zhidan FS</div>
+              </div>
+            </div>
+            <div class="film-strip-wrap">
+              <div class="film-strip">
+                <div class="strip-item" onclick="openLightbox('images/sdl-strip-1.jpg')">
+                  <img src="images/sdl-strip-1.jpg" alt="Surat dari Langit Still 1" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/sdl-strip-2.jpg')">
+                  <img src="images/sdl-strip-2.jpg" alt="Surat dari Langit Still 2" />
+                </div>
+                <div class="strip-item" onclick="openLightbox('images/sdl-strip-3.jpg')">
+                  <img src="images/sdl-strip-3.jpg" alt="Surat dari Langit Still 3" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DOKUMENTASI / DI BALIK LAYAR -->
+  <section id="bts" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Dokumentasi • Di Balik Layar</div>
+        <h2 class="section-title">Di Balik Setiap Frame</h2>
+        <p class="section-desc">
+          Karena film bukan hanya tentang hasil di layar, tetapi tentang proses belajar, diskusi, dan kebersamaan.
+        </p>
+      </div>
+
+      <div class="bts-grid">
+        <figure class="polaroid" onclick="openLightbox('images/bts-1.jpg')">
+          <img src="images/bts-1.jpg" alt="Meet the Filmmaker Community Movie Day" />
+          <figcaption class="polaroid-caption">Meet the Filmmaker • Community Movie Day</figcaption>
+        </figure>
+        <figure class="polaroid" onclick="openLightbox('images/bts-2.jpg')">
+          <img src="images/bts-2.jpg" alt="Diskusi dan Pemutaran Karya Bersama" />
+          <figcaption class="polaroid-caption">Diskusi &amp; Pemutaran Karya Bersama</figcaption>
+        </figure>
+      </div>
+
+      <!-- POLLING INTERAKTIF -->
+      <div class="poll-box">
+        <div class="section-kicker">Interaksi Pengunjung</div>
+        <p style="font-size: 1.05rem; font-weight: 500;">
+          Dari ketiga karya ini, mana yang paling berkesan buat kamu?
+        </p>
+        <div class="poll-options">
+          <button class="poll-btn" onclick="voteFilm(this, 'Payung Hitam')">Payung Hitam</button>
+          <button class="poll-btn" onclick="voteFilm(this, '06.00')">06.00</button>
+          <button class="poll-btn" onclick="voteFilm(this, 'Surat dari Langit')">Surat dari Langit</button>
+        </div>
+        <div id="pollResult" class="poll-result"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="kontak">
+    <div class="container">
+      <p class="footer-quote">
+        “Setiap karya adalah bagian dari perjalanan. Dan perjalanan ini masih terus berlanjut.”
+      </p>
+      <p class="footer-sub">
+        <strong>BSS Production</strong> — Belajar Sama-Sama, Berkarya Bersama.<br />
+        In collaboration with <strong>Osha Pictures</strong>
+      </p>
+
+      <!-- Ganti tanda # dengan link asli kamu -->
+      <div class="social-row">
+        <a href="#" class="btn-outline" target="_blank" rel="noopener">YouTube</a>
+        <a href="#" class="btn-outline" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" class="btn-outline" target="_blank" rel="noopener">Kolaborasi / Kontak</a>
+      </div>
+
+      <p class="copyright">
+        © 2025–2026 BSS Production × Osha Pictures. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Tutup">&times;</button>
+    <img id="lightboxImg" src="" alt="Preview" onclick="event.stopPropagation()" />
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.classList.toggle('active');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Tutup menu saat link diklik (di mobile)
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.classList.remove('active');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Lightbox
+    function openLightbox(src) {
+      const box = document.getElementById('lightbox');
+      const img = document.getElementById('lightboxImg');
+      img.src = src;
+      box.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // Polling
+    function voteFilm(btn, title) {
+      document.querySelectorAll('.poll-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('pollResult').textContent =
+        `Terima kasih! Kamu memilih "${title}" sebagai karya yang paling berkesan.`;
+    }
+  </script>
+</body>
+</html>
