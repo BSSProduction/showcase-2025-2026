@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terbaru & Peluncuran — BSS Production × Osha Pictures</title>
+  <meta name="description" content="Informasi karya terbaru dan jadwal peluncuran film pendek BSS Production × Osha Pictures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-dark: #0a0a0c;
+      --bg-card: #121215;
+      --bg-elevated: #18181d;
+      --gold: #d4af37;
+      --gold-soft: #e5c97a;
+      --cream: #f4efe6;
+      --text-main: #f5f5f5;
+      --text-muted: #a6a6ad;
+      --border: rgba(212, 175, 55, 0.22);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 72px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 20% 12%, rgba(212, 175, 55, 0.1), transparent 38%),
+        radial-gradient(circle at 80% 55%, rgba(212, 175, 55, 0.05), transparent 42%);
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.035;
+      z-index: 999;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(10, 10, 12, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .nav-brand span {
+      color: var(--gold-soft);
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-soft);
+    }
+
+    .nav-badge-new {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 6px;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #0a0a0c;
+      background: var(--gold);
+      border-radius: 4px;
+      vertical-align: middle;
+    }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      z-index: 110;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--text-main);
+      transition: all 0.3s ease;
+      border-radius: 2px;
+    }
+
+    .nav-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.active span:nth-child(2) { opacity: 0; }
+    .nav-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Page Hero */
+    .page-hero {
+      padding: 132px 0 64px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 14px;
+    }
+
+    .page-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 4.8vw, 3.2rem);
+      letter-spacing: 0.1em;
+      margin-bottom: 14px;
+    }
+
+    .page-desc {
+      max-width: 640px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Spotlight Launch Card */
+    .section {
+      padding: 40px 0 88px;
+    }
+
+    .launch-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: minmax(260px, 340px) 1fr;
+      gap: 40px;
+      align-items: center;
+      margin-bottom: 56px;
+    }
+
+    .launch-poster {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 3 / 4;
+      background: var(--bg-elevated);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .launch-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .launch-poster-placeholder {
+      padding: 24px;
+      color: var(--gold-soft);
+      font-family: 'Cinzel', serif;
+      letter-spacing: 0.12em;
+      font-size: 0.95rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border);
+      color: var(--gold-soft);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 10px var(--gold);
+    }
+
+    .launch-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .launch-tagline {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: var(--gold-soft);
+      font-size: 1.12rem;
+      margin-bottom: 18px;
+    }
+
+    .launch-synopsis {
+      color: #d6d6dc;
+      font-size: 0.96rem;
+      margin-bottom: 24px;
+    }
+
+    .launch-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+      padding: 18px 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 26px;
+      font-size: 0.9rem;
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    /* Countdown */
+    .countdown-wrap {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 26px;
+      max-width: 440px;
+    }
+
+    .count-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+
+    .count-num {
+      font-family: 'Cinzel', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--gold-soft);
+      line-height: 1.2;
+    }
+
+    .count-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #0a0a0c;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-soft);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--cream);
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.14);
+      border-color: var(--gold);
+    }
+
+    /* Updates Timeline */
+    .updates-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      letter-spacing: 0.08em;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .updates-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .update-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 24px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .update-card:hover {
+      border-color: var(--border);
+      transform: translateY(-4px);
+    }
+
+    .update-date {
+      font-size: 0.74rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .update-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: var(--cream);
+    }
+
+    .update-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      padding: 56px 0 40px;
+      text-align: center;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .copyright {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .launch-card {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 26px;
+      }
+      .launch-poster {
+        max-width: 300px;
+        margin: 0 auto;
+        width: 100%;
+      }
+      .updates-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle { display: flex; }
+      .nav-links {
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(10, 10, 12, 0.96);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        border-bottom: 1px solid var(--border-subtle);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+      .nav-links.open { max-height: 360px; }
+      .nav-links li { width: 100%; text-align: center; }
+      .nav-links a {
+        display: block;
+        padding: 16px 24px;
+        border-top: 1px solid rgba(255,255,255,0.05);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 18px; }
+      .countdown-wrap { gap: 8px; }
+      .count-num { font-size: 1.2rem; }
+      .btn-row { flex-direction: column; }
+      .btn-primary, .btn-outline { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html#beranda" class="nav-brand">BSS <span>PRODUCTION</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#beranda">Beranda</a></li>
+        <li><a href="index.html#karya">Karya</a></li>
+        <li><a href="terbaru.html" class="active">Terbaru <span class="nav-badge-new">NEW</span></a></li>
+        <li><a href="index.html#bts">Di Balik Layar</a></li>
+        <li><a href="index.html#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">Rilis &amp; Agenda • 2027</div>
+      <h1 class="page-title">Terbaru &amp; Peluncuran</h1>
+      <p class="page-desc">
+        Ruang khusus untuk pembaruan proyek terkini, jadwal tayang perdana, dan kabar peluncuran karya terbaru BSS Production × Osha Pictures.
+      </p>
+    </div>
+  </section>
+
+  <!-- LAUNCH SPOTLIGHT -->
+  <section class="section">
+    <div class="container">
+      <article class="launch-card">
+        <div class="launch-poster">
+          <img
+            src="images/poster-terbaru.jpg"
+            alt="Poster Proyek Terbaru"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+          />
+          <div class="launch-poster-placeholder" style="display: none;">
+            PROYEK TERBARU<br />
+            <span style="font-size: 0.72rem; color: var(--text-muted); font-family: 'Inter', sans-serif; letter-spacing: 0.14em;">
+              Tambahkan images/poster-terbaru.jpg
+            </span>
+          </div>
+        </div>
+
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Segera Diluncurkan
+          </div>
+          <h2 class="launch-title">Judul Karya Terbaru</h2>
+          <p class="launch-tagline">“Sebuah babak baru yang siap dibagikan ke layar.”</p>
+          <p class="launch-synopsis">
+            Ganti bagian ini dengan sinopsis singkat film atau proyek terbaru Anda yang akan segera diluncurkan. Halaman ini sudah dilengkapi hitung mundur otomatis ke tanggal rilis.
+          </p>
+
+          <div class="launch-meta-grid">
+            <div>
+              <div class="meta-label">Tanggal Rilis</div>
+              <div>Segera Diumumkan</div>
+            </div>
+            <div>
+              <div class="meta-label">Format</div>
+              <div>Film Pendek</div>
+            </div>
+            <div>
+              <div class="meta-label">Produksi</div>
+              <div>BSS Production × Osha Pictures</div>
+            </div>
+          </div>
+
+          <!-- HITUNG MUNDUR (ubah data-target di bawah sesuai tanggal peluncuran) -->
+          <div class="countdown-wrap" id="countdown" data-target="2027-02-14T19:00:00+07:00">
+            <div class="count-box">
+              <div class="count-num" id="cdDays">00</div>
+              <div class="count-label">Hari</div>
+            </div>
+            <div class="count-box">
+              <div class="count-num" id="cdHours">00</div>
+              <div class="count-label">Jam</div>
+            </div>
+            <div class="count-box">
+              <div class="count-num" id="cdMinutes">00</div>
+              <div class="count-label">Menit</div>
+            </div>
+            <div class="count-box">
+              <div class="count-num" id="cdSeconds">00</div>
+              <div class="count-label">Detik</div>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <a href="#" class="btn-primary" target="_blank" rel="noopener">Tonton Teaser</a>
+            <a href="index.html#kontak" class="btn-outline">Daftar Info Pemutaran</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- UPDATE & KABAR -->
+      <h2 class="updates-title">Kabar &amp; Tahapan Peluncuran</h2>
+      <div class="updates-grid">
+        <div class="update-card">
+          <div class="update-date">Tahap 01 • Produksi</div>
+          <h3>Pengembangan Cerita &amp; Syuting</h3>
+          <p>Proses kreatif dan pengambilan gambar bersama tim BSS Production dan Osha Pictures.</p>
+        </div>
+        <div class="update-card">
+          <div class="update-date">Tahap 02 • Teaser</div>
+          <h3>Rilis Poster &amp; Cuplikan Perdana</h3>
+          <p>Poster resmi dan teaser singkat akan dibagikan melalui YouTube dan Instagram.</p>
+        </div>
+        <div class="update-card">
+          <div class="update-date">Tahap 03 • Premiere</div>
+          <h3>Peluncuran &amp; Nonton Bareng</h3>
+          <p>Jadwal tayang perdana dan sesi diskusi bersama para pembuat film.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p class="copyright">
+        © 2025–2027 BSS Production × Osha Pictures. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.classList.toggle('active');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.classList.remove('active');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Countdown Timer
+    const cdWrap = document.getElementById('countdown');
+    const targetDate = new Date(cdWrap.dataset.target).getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = Math.max(0, targetDate - now);
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cdDays').textContent = String(d).padStart(2, '0');
+      document.getElementById('cdHours').textContent = String(h).padStart(2, '0');
+      document.getElementById('cdMinutes').textContent = String(m).padStart(2, '0');
+      document.getElementById('cdSeconds').textContent = String(s).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
