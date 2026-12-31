@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terbaru & Peluncuran — BSS Production × Osha Pictures</title>
-  <meta name="description" content="Informasi karya terbaru dan jadwal peluncuran film pendek BSS Production × Osha Pictures." />
+  <title>LIYAN — Terbaru &amp; Peluncuran | BSS Production × Osha Pictures</title>
+  <meta name="description" content="LIYAN — Film pendek Psychological Mystery Thriller dari BSS Production × Osha Pictures. Cek jadwal konten dan tahapan promosi resmi." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet" />
@@ -162,7 +162,7 @@
 
     /* Page Hero */
     .page-hero {
-      padding: 132px 0 64px;
+      padding: 132px 0 48px;
       text-align: center;
     }
 
@@ -190,7 +190,7 @@
 
     /* Spotlight Launch Card */
     .section {
-      padding: 40px 0 88px;
+      padding: 32px 0 88px;
     }
 
     .launch-card {
@@ -202,7 +202,7 @@
       grid-template-columns: minmax(260px, 340px) 1fr;
       gap: 40px;
       align-items: center;
-      margin-bottom: 56px;
+      margin-bottom: 64px;
     }
 
     .launch-poster {
@@ -210,26 +210,24 @@
       border-radius: 12px;
       overflow: hidden;
       border: 1px solid var(--border);
-      aspect-ratio: 3 / 4;
+      aspect-ratio: 2 / 3;
       background: var(--bg-elevated);
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
+      cursor: zoom-in;
     }
 
     .launch-poster img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transition: transform 0.4s ease;
     }
 
-    .launch-poster-placeholder {
-      padding: 24px;
-      color: var(--gold-soft);
-      font-family: 'Cinzel', serif;
-      letter-spacing: 0.12em;
-      font-size: 0.95rem;
+    .launch-poster:hover img {
+      transform: scale(1.03);
     }
 
     .status-pill {
@@ -257,17 +255,26 @@
     }
 
     .launch-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.9rem, 4vw, 2.9rem);
-      line-height: 1.15;
-      margin-bottom: 12px;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+    }
+
+    .launch-genre {
+      font-size: 0.8rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
     }
 
     .launch-tagline {
       font-family: 'Playfair Display', serif;
       font-style: italic;
       color: var(--gold-soft);
-      font-size: 1.12rem;
+      font-size: 1.2rem;
       margin-bottom: 18px;
     }
 
@@ -297,6 +304,14 @@
     }
 
     /* Countdown */
+    .countdown-heading {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 10px;
+    }
+
     .countdown-wrap {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -373,18 +388,94 @@
       border-color: var(--gold);
     }
 
-    /* Updates Timeline */
-    .updates-title {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.4rem, 3vw, 2rem);
-      letter-spacing: 0.08em;
-      margin-bottom: 24px;
-      text-align: center;
+    /* Section Headings */
+    .sub-section {
+      margin-bottom: 64px;
     }
 
+    .sub-section-header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .updates-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.45rem, 3.2vw, 2.1rem);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .updates-desc {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Schedule Table */
+    .table-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      overflow-x: auto;
+    }
+
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      text-align: left;
+      font-size: 0.94rem;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .schedule-table thead th {
+      font-size: 0.76rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      background: rgba(212, 175, 55, 0.06);
+      font-weight: 600;
+    }
+
+    .schedule-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .schedule-table tbody tr:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .td-date {
+      font-weight: 600;
+      color: var(--cream);
+      white-space: nowrap;
+    }
+
+    .td-time {
+      color: var(--gold-soft);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .td-title {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .td-desc {
+      color: var(--text-muted);
+    }
+
+    /* Promotion Phases Timeline */
     .updates-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 20px;
     }
 
@@ -401,12 +492,18 @@
       transform: translateY(-4px);
     }
 
+    .update-card.highlight {
+      border-color: var(--border);
+      background: linear-gradient(145deg, rgba(212, 175, 55, 0.08), var(--bg-card));
+    }
+
     .update-date {
       font-size: 0.74rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--gold);
       margin-bottom: 10px;
+      font-weight: 600;
     }
 
     .update-card h3 {
@@ -433,6 +530,48 @@
       letter-spacing: 0.1em;
     }
 
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(5, 5, 7, 0.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 85vh;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: #fff;
+      background: rgba(255,255,255,0.08);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
     /* Responsive */
     @media (max-width: 900px) {
       .launch-card {
@@ -444,9 +583,6 @@
         max-width: 300px;
         margin: 0 auto;
         width: 100%;
-      }
-      .updates-grid {
-        grid-template-columns: 1fr;
       }
     }
 
@@ -510,10 +646,10 @@
   <!-- PAGE HERO -->
   <section class="page-hero">
     <div class="container">
-      <div class="eyebrow">Rilis &amp; Agenda • 2027</div>
+      <div class="eyebrow">Peluncuran Karya Baru • 2027</div>
       <h1 class="page-title">Terbaru &amp; Peluncuran</h1>
       <p class="page-desc">
-        Ruang khusus untuk pembaruan proyek terkini, jadwal tayang perdana, dan kabar peluncuran karya terbaru BSS Production × Osha Pictures.
+        Ruang khusus untuk pembaruan proyek terkini, jadwal rilis konten, dan tahapan promosi film terbaru BSS Production × Osha Pictures.
       </p>
     </div>
   </section>
@@ -522,18 +658,8 @@
   <section class="section">
     <div class="container">
       <article class="launch-card">
-        <div class="launch-poster">
-          <img
-            src="images/poster-terbaru.jpg"
-            alt="Poster Proyek Terbaru"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
-          />
-          <div class="launch-poster-placeholder" style="display: none;">
-            PROYEK TERBARU<br />
-            <span style="font-size: 0.72rem; color: var(--text-muted); font-family: 'Inter', sans-serif; letter-spacing: 0.14em;">
-              Tambahkan images/poster-terbaru.jpg
-            </span>
-          </div>
+        <div class="launch-poster" onclick="openLightbox('images/poster-terbaru.jpg')">
+          <img src="images/poster-terbaru.jpg" alt="Poster Resmi Film LIYAN" />
         </div>
 
         <div>
@@ -541,20 +667,29 @@
             <span class="status-dot"></span>
             Segera Diluncurkan
           </div>
-          <h2 class="launch-title">Judul Karya Terbaru</h2>
-          <p class="launch-tagline">“Sebuah babak baru yang siap dibagikan ke layar.”</p>
+          <h2 class="launch-title">LIYAN</h2>
+          <div class="launch-genre">Psychological Mystery Thriller</div>
+          <p class="launch-tagline">“Siapa yang sebenarnya sedang kau cari?”</p>
           <p class="launch-synopsis">
-            Ganti bagian ini dengan sinopsis singkat film atau proyek terbaru Anda yang akan segera diluncurkan. Halaman ini sudah dilengkapi hitung mundur otomatis ke tanggal rilis.
+            Sebuah karya terbaru dari BSS Production × Osha Pictures yang membawa penonton ke dalam nuansa misteri dan ketegangan psikologis. Ikuti seluruh rangkaian pengenalan, balik layar, hingga penayangan perdana resminya di YouTube BSS Production Studio.
           </p>
 
           <div class="launch-meta-grid">
             <div>
               <div class="meta-label">Tanggal Rilis</div>
-              <div>Segera Diumumkan</div>
+              <div>31 Januari 2027</div>
             </div>
             <div>
               <div class="meta-label">Format</div>
               <div>Film Pendek</div>
+            </div>
+            <div>
+              <div class="meta-label">Written by</div>
+              <div>Zhidan FS</div>
+            </div>
+            <div>
+              <div class="meta-label">Cast</div>
+              <div>Bagos Fajar S. | Naira Oxcellina N.</div>
             </div>
             <div>
               <div class="meta-label">Produksi</div>
@@ -562,8 +697,8 @@
             </div>
           </div>
 
-          <!-- HITUNG MUNDUR (ubah data-target di bawah sesuai tanggal peluncuran) -->
-          <div class="countdown-wrap" id="countdown" data-target="2027-02-14T19:00:00+07:00">
+          <div class="countdown-heading">Menuju Rilis Film LIYAN • 31 Jan 2027 (19.00 WIB)</div>
+          <div class="countdown-wrap" id="countdown" data-target="2027-01-31T19:00:00+07:00">
             <div class="count-box">
               <div class="count-num" id="cdDays">00</div>
               <div class="count-label">Hari</div>
@@ -583,29 +718,116 @@
           </div>
 
           <div class="btn-row">
-            <a href="#" class="btn-primary" target="_blank" rel="noopener">Tonton Teaser</a>
-            <a href="index.html#kontak" class="btn-outline">Daftar Info Pemutaran</a>
+            <a href="#jadwal-rilis" class="btn-primary">Lihat Jadwal Konten</a>
+            <a href="index.html#kontak" class="btn-outline">Info &amp; Kolaborasi</a>
           </div>
         </div>
       </article>
 
-      <!-- UPDATE & KABAR -->
-      <h2 class="updates-title">Kabar &amp; Tahapan Peluncuran</h2>
-      <div class="updates-grid">
-        <div class="update-card">
-          <div class="update-date">Tahap 01 • Produksi</div>
-          <h3>Pengembangan Cerita &amp; Syuting</h3>
-          <p>Proses kreatif dan pengambilan gambar bersama tim BSS Production dan Osha Pictures.</p>
+      <!-- JADWAL RILIS KONTEN JANUARI -->
+      <div id="jadwal-rilis" class="sub-section">
+        <div class="sub-section-header">
+          <div class="eyebrow">Januari 2027</div>
+          <h2 class="updates-title">Jadwal Rilis Konten LIYAN</h2>
+          <p class="updates-desc">
+            Catat tanggal dan jamnya agar tidak ketinggalan setiap update menuju perilisan film LIYAN.
+          </p>
         </div>
-        <div class="update-card">
-          <div class="update-date">Tahap 02 • Teaser</div>
-          <h3>Rilis Poster &amp; Cuplikan Perdana</h3>
-          <p>Poster resmi dan teaser singkat akan dibagikan melalui YouTube dan Instagram.</p>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Tanggal</th>
+                <th>Jam (WIB)</th>
+                <th>Konten</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="td-date">13 Jan</td>
+                <td class="td-time">19.00</td>
+                <td class="td-title">LIYAN — Sebuah Karya Baru</td>
+                <td class="td-desc">Pengenalan proyek</td>
+              </tr>
+              <tr>
+                <td class="td-date">16 Jan</td>
+                <td class="td-time">19.00</td>
+                <td class="td-title">Poster Resmi LIYAN</td>
+                <td class="td-desc">Memperkenalkan identitas film</td>
+              </tr>
+              <tr>
+                <td class="td-date">19 Jan</td>
+                <td class="td-time">19.00</td>
+                <td class="td-title">Behind the Production</td>
+                <td class="td-desc">Kilas balik proses syuting</td>
+              </tr>
+              <tr>
+                <td class="td-date">22 Jan</td>
+                <td class="td-time">19.00</td>
+                <td class="td-title">Behind the Editing</td>
+                <td class="td-desc">Proses pascaproduksi</td>
+              </tr>
+              <tr>
+                <td class="td-date">25 Jan</td>
+                <td class="td-time">19.00</td>
+                <td class="td-title">Mengenal Dunia LIYAN</td>
+                <td class="td-desc">Memperkenalkan nuansa misteri</td>
+              </tr>
+              <tr>
+                <td class="td-date">28 Jan</td>
+                <td class="td-time">19.00</td>
+                <td class="td-title">Coming Soon — LIYAN</td>
+                <td class="td-desc">Pengumuman film segera hadir</td>
+              </tr>
+              <tr>
+                <td class="td-date">31 Jan</td>
+                <td class="td-time">19.00</td>
+                <td class="td-title">First Look LIYAN</td>
+                <td class="td-desc">Cuplikan visual film jika sudah siap</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-        <div class="update-card">
-          <div class="update-date">Tahap 03 • Premiere</div>
-          <h3>Peluncuran &amp; Nonton Bareng</h3>
-          <p>Jadwal tayang perdana dan sesi diskusi bersama para pembuat film.</p>
+      </div>
+
+      <!-- TAHAPAN PROMOSI -->
+      <div class="sub-section" style="margin-bottom: 0;">
+        <div class="sub-section-header">
+          <div class="eyebrow">Roadmap</div>
+          <h2 class="updates-title">Tahapan Promosi LIYAN Selanjutnya</h2>
+          <p class="updates-desc">
+            Alur perjalanan promosi dari pengenalan hingga pascaperilisan.
+          </p>
+        </div>
+
+        <div class="updates-grid">
+          <div class="update-card">
+            <div class="update-date">01 • Januari</div>
+            <h3>Pengenalan</h3>
+            <p>Memperkenalkan judul, poster, konsep, dan proses produksi.</p>
+          </div>
+          <div class="update-card">
+            <div class="update-date">02 • Februari</div>
+            <h3>Membangun Rasa Penasaran</h3>
+            <p>Teaser, pengenalan karakter, potongan adegan, dan official trailer jika editing sudah selesai.</p>
+          </div>
+          <div class="update-card">
+            <div class="update-date">03 • Menjelang Rilis</div>
+            <h3>Promosi Utama</h3>
+            <p>Pengumuman tanggal tayang, poster resmi, trailer, dan pengingat penayangan.</p>
+          </div>
+          <div class="update-card highlight">
+            <div class="update-date">04 • Hari Perilisan</div>
+            <h3>Penayangan Perdana</h3>
+            <p>Film lengkap tayang di YouTube BSS Production Studio.</p>
+          </div>
+          <div class="update-card">
+            <div class="update-date">05 • Pascaperilisan</div>
+            <h3>Perjalanan Berlanjut</h3>
+            <p>BTS, cuplikan terbaik, That's a Wrap, dan The Film Journey.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -619,6 +841,12 @@
       </p>
     </div>
   </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Tutup">&times;</button>
+    <img id="lightboxImg" src="" alt="Preview Poster" onclick="event.stopPropagation()" />
+  </div>
 
   <script>
     // Mobile Menu Toggle
@@ -637,6 +865,24 @@
         navToggle.classList.remove('active');
         navToggle.setAttribute('aria-expanded', 'false');
       });
+    });
+
+    // Lightbox
+    function openLightbox(src) {
+      const box = document.getElementById('lightbox');
+      const img = document.getElementById('lightboxImg');
+      img.src = src;
+      box.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
     });
 
     // Countdown Timer
